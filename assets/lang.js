@@ -14,6 +14,14 @@
     }
     var title = root.getAttribute("data-title-" + value);
     if (title) document.title = title;
+    var film = document.getElementById("film");
+    var src = film && film.getAttribute("data-src-" + value);
+    if (src && film.getAttribute("src") !== src) {
+      film.setAttribute("poster", film.getAttribute("data-poster-" + value));
+      film.setAttribute("src", src);
+      var playing = film.play && film.play();
+      if (playing && playing.catch) playing.catch(function () {});
+    }
   }
 
   apply(lang);
