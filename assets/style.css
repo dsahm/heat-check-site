@@ -67,6 +67,8 @@ html[data-lang="de"] [lang="en"]:not(html) { display: none !important; }
 .hero .tagline { font-size: clamp(19px, 2.6vw, 24px); color: var(--muted); max-width: 560px; margin: 20px auto 0; }
 .badge { display: inline-flex; align-items: center; gap: 10px; margin-top: 36px; padding: 14px 24px; border-radius: 999px; background: var(--sunset); color: #1b1e30; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; font-size: 14px; }
 .badge::before { content: "\2665\FE0E"; font-size: 16px; }
+a.badge { text-decoration: none; }
+a.badge:hover { color: #1b1e30; filter: brightness(1.05); }
 
 /* Film */
 .film-section { padding-top: 0; padding-bottom: 56px; }
